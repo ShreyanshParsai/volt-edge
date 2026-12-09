@@ -1,0 +1,27 @@
+
+# VOLTEDGE CONFIGURATION
+
+APP_NAME = "VoltEdge"
+APP_TAGLINE = "Think Faster. Trade Smarter."
+
+INITIAL_CAPITAL = 20000
+
+# Market settings
+DEFAULT_MARKET = "NSE"
+DEFAULT_PERIOD = "1y"
+DEFAULT_INTERVAL = "1d"
+
+# Risk settings
+RISK_PER_TRADE = 1.0
+MAX_PORTFOLIO_EXPOSURE = 80.0
+STOP_ATR_MULTIPLIER = 1.5
+REWARD_RISK_RATIO = 2.0
+MAX_HOLDING_DAYS = 15
+
+# Scanner settings
+MIN_VOLUME_RATIO = 1.2
+RSI_MIN = 50
+RSI_MAX = 65
+
+# Data settings
+DATA_PROVIDER = "Yahoo Finance"

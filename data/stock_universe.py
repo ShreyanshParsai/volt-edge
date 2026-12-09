@@ -1,0 +1,25 @@
+
+# VOLTEDGE - NSE Stock Universe
+
+NIFTY_50 = [
+    "ADANIENT", "ADANIPORTS", "APOLLOHOSP",
+    "ASIANPAINT", "AXISBANK", "BAJAJ-AUTO",
+    "BAJFINANCE", "BAJAJFINSV", "BEL",
+    "BHARTIARTL", "CIPLA", "COALINDIA",
+    "DRREDDY", "EICHERMOT", "ETERNAL",
+    "GRASIM", "HCLTECH", "HDFCBANK",
+    "HDFCLIFE", "HINDALCO", "HINDUNILVR",
+    "ICICIBANK", "INDIGO", "INFY",
+    "ITC", "JIOFIN", "JSWSTEEL",
+    "KOTAKBANK", "LT", "M&M",
+    "MARUTI", "NESTLEIND", "NTPC",
+    "ONGC", "POWERGRID", "RELIANCE",
+    "SBILIFE", "SBIN", "SHRIRAMFIN",
+    "SUNPHARMA", "TATACONSUM", "TATASTEEL",
+    "TCS", "TECHM", "TITAN",
+    "TRENT", "ULTRACEMCO", "WIPRO"
+]
+
+
+def get_yahoo_ticker(symbol):
+    return f"{symbol}.NS"
